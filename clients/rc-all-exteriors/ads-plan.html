@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RC All Exteriors: Google Ads plan</title>
+  <meta name="description" content="Your Local Services Ads updates and the Google search campaign we're building for RC All Exteriors." />
+  <meta property="og:title" content="RC All Exteriors: Google Ads plan" />
+  <meta property="og:description" content="Your Local Services Ads updates and the Google search campaign we're building for you." />
+  <meta property="og:image" content="https://proposals.thesurgeagency.com/brand/SurgeProposalOG.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="https://thesurgeagency.com/favicon.ico" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :root {
+      --accent: #0F2ACE; --accent-hover: #0B21A6; --tint: #EEF0FC;
+      --navy: #0A1030; --fg: #0A1030; --muted: #4B506B; --subtle: #5F6480;
+      --surface: #FFFFFF; --surface-muted: #F4F5FA; --surface-subtle: #EEF0F5;
+      --border: #E0E2EC; --border-2: #CFD2DE; --inv-muted: #D3D4DA;
+      --r-sm: 6px; --r-md: 10px; --r-lg: 14px;
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; font-family: "Manrope", sans-serif; font-size: 18px; line-height: 1.6; color: var(--fg); background: var(--surface); }
+    img { max-width: 100%; display: block; }
+    a { color: var(--accent); }
+    h1, h2, h3, .h { font-family: "Archivo", sans-serif; font-stretch: 125%; font-weight: 700; letter-spacing: -0.015em; margin: 0; line-height: 1.1; }
+    p { margin: 0; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    @media (min-width: 900px) { .wrap { padding: 0 48px; } }
+    section { padding: 72px 0; }
+    @media (min-width: 900px) { section { padding: 104px 0; } }
+    .muted-bg { background: var(--surface-muted); }
+    .eyebrow { display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+    .eyebrow::before { content: ""; width: 24px; height: 2px; background: var(--accent); flex-shrink: 0; }
+    .sec-head { max-width: 820px; margin-bottom: 40px; }
+    .sec-head h2 { font-size: 28px; margin-bottom: 16px; }
+    @media (min-width: 900px) { .sec-head h2 { font-size: 40px; } }
+    .sec-head p { color: var(--muted); }
+    .grid { display: grid; gap: 16px; }
+    @media (min-width: 640px) { .g2 { grid-template-columns: repeat(2, minmax(0,1fr)); } .g4 { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+    @media (min-width: 900px) { .g3 { grid-template-columns: repeat(3, minmax(0,1fr)); } .g4 { grid-template-columns: repeat(4, minmax(0,1fr)); } .grid { gap: 24px; } }
+    .card { border: 1px solid var(--border); border-radius: var(--r-lg); padding: 24px; background: var(--surface); }
+    .card .label { font-size: 15px; font-weight: 600; color: var(--muted); }
+    .card .big { font-family: "Archivo", sans-serif; font-stretch: 125%; font-weight: 700; font-size: 40px; line-height: 1.15; color: var(--accent); margin: 4px 0 8px; }
+    .card .small { font-size: 16px; line-height: 1.5; color: var(--muted); }
+    .card.dark { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .card.dark .label, .card.dark .small { color: var(--inv-muted); }
+    .card.dark .big { color: #fff; }
+    .card.dark .big span { font-family: "Manrope", sans-serif; font-weight: 500; font-size: 17px; color: var(--inv-muted); margin-left: 8px; }
+    .panel { background: var(--tint); border-radius: var(--r-lg); padding: 28px; }
+    .panel h3 { font-size: 21px; margin-bottom: 10px; }
+    .panel p { font-size: 17px; color: var(--muted); }
+
+    /* Top bar + language */
+    .topbar { background: var(--navy); }
+    .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 72px; }
+    .topbar img { width: 132px; height: auto; }
+    .lang { display: flex; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 3px; }
+    .lang button { font: 600 14px "Manrope", sans-serif; color: var(--inv-muted); background: none; border: 0; border-radius: 999px; padding: 8px 14px; min-height: 36px; cursor: pointer; }
+    .lang button[aria-pressed="true"] { background: #fff; color: var(--navy); }
+    html[data-lang="en"] [lang="es"], html[data-lang="es"] [lang="en"] { display: none !important; }
+
+    /* Hero */
+    .hero { background: var(--navy); color: #fff; position: relative; overflow: hidden; }
+    .hero .wrap { display: grid; gap: 32px; padding-top: 40px; padding-bottom: 56px; }
+    .hero h1 { font-size: 34px; line-height: 1.08; margin: 0 0 20px; }
+    .hero .lede { font-size: 19px; color: var(--inv-muted); max-width: 620px; }
+    .hero .eyebrow { color: var(--inv-muted); }
+    .hero .eyebrow::before { background: #fff; }
+    .hero-photo { border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 4 / 3; }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .prepared { margin-top: 24px; font-size: 15px; color: var(--inv-muted); }
+    @media (min-width: 900px) {
+      .hero .wrap { grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); align-items: center; padding-top: 72px; padding-bottom: 88px; gap: 56px; }
+      .hero h1 { font-size: 52px; }
+      .hero-photo { aspect-ratio: 3 / 4; max-height: 520px; }
+    }
+
+    /* Before/after list */
+    .ba { border: 1px solid var(--border); border-radius: var(--r-lg); overflow: hidden; margin: 24px 0; }
+    .ba-row { display: grid; gap: 6px; padding: 18px 20px; border-top: 1px solid var(--border); font-size: 16px; line-height: 1.5; }
+    .ba-row:first-child { border-top: 0; }
+    .ba-row .k { font-weight: 700; font-size: 17px; }
+    .ba-row .was { color: var(--muted); }
+    .ba-row .was::before, .ba-row .now::before { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-right: 8px; }
+    html[data-lang="en"] .ba-row .was::before { content: "Before"; color: var(--subtle); }
+    html[data-lang="en"] .ba-row .now::before { content: "Now"; color: var(--accent); }
+    html[data-lang="es"] .ba-row .was::before { content: "Antes"; color: var(--subtle); }
+    html[data-lang="es"] .ba-row .now::before { content: "Ahora"; color: var(--accent); }
+    .ba-head { display: none; }
+    @media (min-width: 900px) {
+      .ba-row, .ba-head { grid-template-columns: 220px minmax(0,1fr) minmax(0,1fr); gap: 24px; padding: 16px 28px; }
+      .ba-head { display: grid; background: var(--surface-muted); font-size: 14px; font-weight: 600; color: var(--subtle); }
+      .ba-row .was::before, .ba-row .now::before { display: none; }
+    }
+
+    /* Ad mockups */
+    .mock-wrap { display: grid; gap: 32px; align-items: start; }
+    @media (min-width: 1000px) { .mock-wrap { grid-template-columns: 360px minmax(0,1fr); gap: 48px; } }
+    .g-font { font-family: Arial, Helvetica, sans-serif; }
+    .phone { width: 100%; max-width: 360px; margin: 0 auto; border: 9px solid var(--navy); border-radius: 40px; background: #fff; overflow: hidden; }
+    .mock-search { padding: 18px 14px 12px; border-bottom: 1px solid var(--border); }
+    .mock-bar { height: 42px; border-radius: 21px; border: 1px solid var(--border-2); display: flex; align-items: center; padding: 0 16px; font-size: 15px; color: #202124; }
+    .mock-block { padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+    .spons { font-size: 13px; font-weight: 700; color: #202124; }
+    .lsa-card { border: 2px solid var(--accent); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 5px; }
+    .lsa-card .name { font-size: 17px; font-weight: 700; color: #202124; }
+    .lsa-card .meta { font-size: 14px; color: #4D5156; }
+    .stars { color: #E8A100; }
+    .btns { display: flex; gap: 8px; margin-top: 6px; }
+    .btns span { flex: 1; height: 36px; border-radius: 18px; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .btn-solid { background: var(--accent); color: #fff; }
+    .btn-line { border: 1px solid var(--border-2); color: var(--accent); }
+    .other { border: 1px solid var(--border); border-radius: 12px; padding: 12px; font-size: 14px; color: #9AA0A6; }
+    .ad { position: relative; }
+    .ad.hl::after { content: ""; position: absolute; inset: 4px; border: 2px solid var(--accent); border-radius: 12px; pointer-events: none; }
+    .adv { display: flex; align-items: center; gap: 10px; }
+    .fav { width: 28px; height: 28px; border-radius: 14px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .adv .n { font-size: 14px; color: #202124; display: block; }
+    .adv .u { font-size: 12px; color: #4D5156; display: block; word-break: break-all; }
+    .ad-h { font-size: 18px; line-height: 1.3; color: #1A0DAB; }
+    .ad-d { font-size: 14px; line-height: 1.5; color: #4D5156; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chips span { border: 1px solid var(--border-2); border-radius: 16px; padding: 6px 12px; font-size: 13px; color: #1A0DAB; }
+    .callbtn { height: 40px; border-radius: 20px; border: 1px solid var(--border-2); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: var(--accent); }
+    .browser { border: 1px solid var(--border); border-radius: var(--r-lg); overflow: hidden; background: #fff; }
+    .browser .bar { height: 36px; background: var(--surface-subtle); display: flex; align-items: center; gap: 7px; padding: 0 14px; }
+    .browser .bar i { width: 10px; height: 10px; border-radius: 5px; background: var(--border-2); }
+    .browser .body { padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+    .sitelinks { display: grid; gap: 10px 32px; padding-left: 12px; }
+    @media (min-width: 640px) { .sitelinks { grid-template-columns: repeat(2, minmax(0,1fr)); } .browser .body { padding: 24px 32px; } .browser .ad-h { font-size: 20px; } }
+    .sitelinks b { font-weight: 400; font-size: 16px; color: #1A0DAB; display: block; }
+    .sitelinks span { font-size: 13px; color: #4D5156; }
+    .caption { text-align: center; font-size: 15px; font-weight: 600; color: var(--muted); margin-top: 14px; }
+    .note { font-size: 14px; color: var(--subtle); margin-top: 16px; }
+
+    /* Ad groups */
+    .groups { display: flex; flex-direction: column; gap: 12px; }
+    .group { border: 1px solid var(--border); border-radius: var(--r-lg); padding: 20px; display: grid; gap: 12px; background: #fff; }
+    .group .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .group h3 { font-size: 19px; }
+    .group .amt { font-family: "Archivo", sans-serif; font-stretch: 125%; font-weight: 700; font-size: 22px; color: var(--accent); white-space: nowrap; }
+    .group .amt small { font-family: "Manrope", sans-serif; font-weight: 500; font-size: 14px; color: var(--subtle); margin-left: 6px; }
+    .meter { height: 8px; border-radius: 4px; background: var(--surface-subtle); }
+    .meter i { display: block; height: 8px; border-radius: 4px; background: var(--accent); }
+    .kw { display: flex; flex-wrap: wrap; gap: 6px; }
+    .kw span { background: var(--tint); border-radius: var(--r-sm); padding: 4px 10px; font-size: 14px; font-weight: 500; }
+    .dest { font-size: 15px; color: var(--muted); }
+    .dest b { color: var(--fg); }
+    @media (min-width: 900px) {
+      .group { grid-template-columns: 260px minmax(0,1fr) 220px; align-items: center; gap: 24px; padding: 20px 28px; }
+      .group .top { flex-direction: column; align-items: flex-start; gap: 4px; }
+    }
+    .budget-chip { display: inline-flex; flex-direction: column; background: var(--navy); color: #fff; border-radius: var(--r-lg); padding: 18px 24px; margin-bottom: 32px; }
+    .budget-chip .h { font-size: 32px; }
+    .budget-chip span { font-size: 15px; color: var(--inv-muted); }
+
+    /* Flow */
+    .flow { display: grid; gap: 12px; }
+    .step { border: 1px solid var(--border); background: #fff; border-radius: var(--r-lg); padding: 20px; position: relative; }
+    .step h3 { font-size: 18px; margin-bottom: 6px; }
+    .step p { font-size: 16px; line-height: 1.5; color: var(--muted); }
+    .step.dark { background: var(--navy); border-color: var(--navy); }
+    .step.dark h3 { color: #fff; } .step.dark p { color: var(--inv-muted); }
+    .step.ring { border: 2px solid var(--accent); }
+    .step:not(:last-child)::after { content: ""; position: absolute; left: 50%; bottom: -12px; width: 2px; height: 12px; background: var(--accent); }
+    @media (min-width: 1000px) {
+      .flow { grid-template-columns: repeat(5, minmax(0,1fr)); gap: 20px; }
+      .step:not(:last-child)::after { left: auto; right: -20px; bottom: auto; top: 50%; width: 20px; height: 2px; }
+    }
+
+    /* Rollout */
+    .two { display: grid; gap: 24px; margin-top: 40px; }
+    @media (min-width: 900px) { .two { grid-template-columns: minmax(0,3fr) minmax(0,2fr); gap: 32px; } }
+    .tl { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+    .tl li { display: grid; grid-template-columns: 88px minmax(0,1fr); gap: 16px; font-size: 17px; line-height: 1.5; }
+    .tl .when { font-family: "Archivo", sans-serif; font-stretch: 125%; font-weight: 700; font-size: 15px; color: var(--accent); padding-top: 2px; }
+    .need { background: var(--navy); color: #fff; border-radius: var(--r-lg); padding: 28px; }
+    .need h3 { font-size: 22px; margin-bottom: 18px; }
+    .need ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px; }
+    .need li { display: grid; grid-template-columns: 22px minmax(0,1fr); gap: 12px; font-size: 17px; line-height: 1.5; }
+    .need li::before { content: ""; width: 18px; height: 18px; border: 1.75px solid #fff; border-radius: 4px; margin-top: 3px; }
+
+    footer { background: var(--navy); color: var(--inv-muted); padding: 48px 0; font-size: 16px; }
+    footer .wrap { display: flex; flex-direction: column; gap: 20px; }
+    footer a { color: #fff; font-weight: 600; text-decoration: none; }
+    footer .h { color: #fff; font-size: 22px; }
+    .contact { display: flex; flex-wrap: wrap; gap: 12px; }
+    .contact a { border: 1px solid rgba(255,255,255,0.3); border-radius: var(--r-md); padding: 12px 18px; min-height: 44px; display: inline-flex; align-items: center; }
+  </style>
+</head>
+<body>
+<script>document.documentElement.setAttribute('data-lang', 'en');</script>
+
+<div class="topbar">
+  <div class="wrap">
+    <img src="/clients/rc-all-exteriors/img/rc-logo-white.svg" alt="RC All Exteriors" />
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="en" aria-pressed="true">English</button>
+      <button type="button" data-set="es" aria-pressed="false">Español</button>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow"><span lang="en">Google Ads plan · December 2026</span><span lang="es">Plan de Google Ads · diciembre 2026</span></div>
+      <h1><span lang="en">More roofing calls from people already searching for a roofer</span><span lang="es">Más llamadas de personas que ya están buscando un techador</span></h1>
+      <p class="lede"><span lang="en">Your Local Services Ads are now set up to show more. Next, we add one Google search campaign at $70 a day, built around the jobs you want and sent to pages made to get the call.</span><span lang="es">Sus anuncios de Local Services ya están configurados para mostrarse más. Ahora agregamos una campaña de búsqueda en Google de $70 al día, enfocada en los trabajos que usted quiere y enviando a la gente a páginas hechas para que llamen.</span></p>
+      <p class="prepared"><span lang="en">Prepared for Ricardo by The Surge Agency</span><span lang="es">Preparado para Ricardo por The Surge Agency</span></p>
+    </div>
+    <div class="hero-photo"><img src="/clients/rc-all-exteriors/img/rc-two-story-roof.webp" alt="Two-story brick home with a new gray shingle roof by RC All Exteriors" width="900" height="1200" /></div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="grid g4">
+      <div class="card"><div class="label"><span lang="en">Daily budget</span><span lang="es">Presupuesto diario</span></div><div class="big">$70</div><p class="small"><span lang="en">About $2,100 a month, paid to Google directly. Raised to $100 only if leads cost under $200.</span><span lang="es">Unos $2,100 al mes, pagados directamente a Google. Subimos a $100 solo si cada cliente potencial cuesta menos de $200.</span></p></div>
+      <div class="card"><div class="label"><span lang="en">Searches in your area</span><span lang="es">Búsquedas en su zona</span></div><div class="big">4,000</div><p class="small"><span lang="en">Roofing searches a month across Prince William, Fairfax, Arlington and Alexandria.</span><span lang="es">Búsquedas de techos al mes en Prince William, Fairfax, Arlington y Alexandria.</span></p></div>
+      <div class="card"><div class="label"><span lang="en">First month goal</span><span lang="es">Meta del primer mes</span></div><div class="big">6 to 10</div><p class="small"><span lang="en">New leads from search, on top of LSA. Month two target: under $200 a lead.</span><span lang="es">Clientes potenciales nuevos de búsqueda, además de LSA. Meta del segundo mes: menos de $200 por cliente.</span></p></div>
+      <div class="card"><div class="label"><span lang="en">Go live</span><span lang="es">Lanzamiento</span></div><div class="big">Dec 14</div><p class="small"><span lang="en">Right when roofing searches come back after the November slowdown.</span><span lang="es">Justo cuando las búsquedas de techos vuelven a subir después de noviembre.</span></p></div>
+    </div>
+    <div class="grid g2" style="margin-top:24px">
+      <div class="panel"><h3><span lang="en">Why this is different from your last ads</span><span lang="es">Por qué esto es diferente a sus anuncios anteriores</span></h3><p><span lang="en">Your old campaigns were Google's automatic Smart campaigns. They bought cheap map and display clicks, about 55 cents each, and couldn't tell what turned into a call. About $1,180 brought 3 leads.</span><span lang="es">Sus campañas anteriores eran campañas automáticas "Smart" de Google. Compraban clics baratos en mapas y anuncios gráficos, unos 55 centavos cada uno, y no sabían cuáles se convertían en llamadas. Unos $1,180 trajeron 3 clientes potenciales.</span></p></div>
+      <div class="panel"><h3><span lang="en">What we do instead</span><span lang="es">Lo que hacemos ahora</span></h3><p><span lang="en">We pick every search we pay for, block the junk, send people to a page about the exact job, and count every call and form. You see it all in your Command Center.</span><span lang="es">Elegimos cada búsqueda por la que pagamos, bloqueamos lo que no sirve, mandamos a la gente a una página del trabajo exacto y contamos cada llamada y formulario. Usted lo ve todo en su Command Center.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="muted-bg">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow"><span lang="en">Already done: your Local Services Ads</span><span lang="es">Ya hecho: sus Local Services Ads</span></div>
+      <h2><span lang="en">Your LSA is now open longer and showing for more of your work</span><span lang="es">Su LSA ahora está abierto más horas y aparece para más de sus servicios</span></h2>
+      <p><span lang="en">Your budget wasn't the problem. LSA only charges when a lead comes in, and your ads were only allowed to show for part of the week and part of your services. Here is what we changed on Nov 30, after we finished Google's verification together.</span><span lang="es">El presupuesto no era el problema. LSA solo cobra cuando llega un cliente potencial, y sus anuncios solo podían mostrarse parte de la semana y para parte de sus servicios. Esto es lo que cambiamos el 30 de noviembre, después de terminar juntos la verificación de Google.</span></p>
+    </div>
+    <div class="grid g3">
+      <div class="card dark"><div class="label"><span lang="en">Hours your ads can show</span><span lang="es">Horas que pueden mostrarse</span></div><div class="big">98<span><span lang="en">a week, up from 60</span><span lang="es">por semana, antes 60</span></span></div><p class="small"><span lang="en">7 AM to 9 PM every day. Evenings and Sundays, when homeowners are home and searching, are now covered.</span><span lang="es">De 7 AM a 9 PM todos los días. Ahora cubre las noches y los domingos, cuando los dueños de casa están buscando.</span></p></div>
+      <div class="card dark"><div class="label"><span lang="en">Services you show for</span><span lang="es">Servicios donde aparece</span></div><div class="big">14<span><span lang="en">up from 5</span><span lang="es">antes 5</span></span></div><p class="small"><span lang="en">Roofing, plus siding, windows and doors, which were turned off before.</span><span lang="es">Techos, más siding, ventanas y puertas, que antes estaban apagados.</span></p></div>
+      <div class="card dark"><div class="label"><span lang="en">Your budget</span><span lang="es">Su presupuesto</span></div><div class="big">$600<span><span lang="en">a week, max</span><span lang="es">por semana, máximo</span></span></div><p class="small"><span lang="en">Unchanged. You still only pay per lead, and you can dispute bad leads for a credit.</span><span lang="es">Sin cambios. Solo paga por cliente potencial y puede disputar los que no sirven para recibir un crédito.</span></p></div>
+    </div>
+    <div class="ba">
+      <div class="ba-head"><span lang="en">Setting</span><span lang="es">Ajuste</span><span lang="en">Before</span><span lang="es">Antes</span><span lang="en">Now</span><span lang="es">Ahora</span></div>
+      <div class="ba-row"><span class="k"><span lang="en">Verification</span><span lang="es">Verificación</span></span><span class="was"><span lang="en">Pending, ads at risk of being limited</span><span lang="es">Pendiente, los anuncios podían limitarse</span></span><span class="now"><span lang="en">Done</span><span lang="es">Completada</span></span></div>
+      <div class="ba-row"><span class="k"><span lang="en">Hours</span><span lang="es">Horario</span></span><span class="was"><span lang="en">Monday to Saturday, 7 AM to 5 PM</span><span lang="es">Lunes a sábado, 7 AM a 5 PM</span></span><span class="now"><span lang="en">Every day, 7 AM to 9 PM</span><span lang="es">Todos los días, 7 AM a 9 PM</span></span></div>
+      <div class="ba-row"><span class="k"><span lang="en">Roofing</span><span lang="es">Techos</span></span><span class="was"><span lang="en">Inspection, installation, repair, damage repair, gutter installation</span><span lang="es">Inspección, instalación, reparación, reparación de daños, instalación de canaletas</span></span><span class="now"><span lang="en">Adds gutter repair, skylight installation, skylight repair</span><span lang="es">Agrega reparación de canaletas, instalación y reparación de tragaluces</span></span></div>
+      <div class="ba-row"><span class="k">Siding</span><span class="was"><span lang="en">Off</span><span lang="es">Apagado</span></span><span class="now"><span lang="en">On: installation, repair and maintenance</span><span lang="es">Encendido: instalación, reparación y mantenimiento</span></span></div>
+      <div class="ba-row"><span class="k"><span lang="en">Windows and doors</span><span lang="es">Ventanas y puertas</span></span><span class="was"><span lang="en">Off</span><span lang="es">Apagado</span></span><span class="now"><span lang="en">On: window and door installation and repair</span><span lang="es">Encendido: instalación y reparación de ventanas y puertas</span></span></div>
+      <div class="ba-row"><span class="k"><span lang="en">Lead tracking</span><span lang="es">Seguimiento</span></span><span class="was"><span lang="en">Emails only</span><span lang="es">Solo correos</span></span><span class="now"><span lang="en">Every LSA lead also lands in your Command Center</span><span lang="es">Cada cliente de LSA también llega a su Command Center</span></span></div>
+    </div>
+    <div class="grid g2">
+      <div class="panel" style="background:#fff;border:1px solid var(--border)"><h3><span lang="en">What to expect</span><span lang="es">Qué esperar</span></h3><p><span lang="en">In November your LSA spent about $215 of a $1,800 budget because it couldn't show enough. With more hours and more services, and searches picking back up in December, we expect lead volume and spend to climb back toward the $500 to $1,000 a month you were used to. You only pay that when leads come in.</span><span lang="es">En noviembre su LSA gastó unos $215 de un presupuesto de $1,800 porque no podía mostrarse lo suficiente. Con más horas, más servicios y más búsquedas en diciembre, esperamos que los clientes y el gasto vuelvan a los $500 a $1,000 al mes de antes. Solo paga eso cuando llegan clientes.</span></p></div>
+      <div class="panel" style="background:#fff;border:1px solid var(--border)"><h3><span lang="en">Your part</span><span lang="es">Su parte</span></h3><p><span lang="en">Pick up calls 7 AM to 9 PM, since Google ranks you lower if calls go unanswered. Mark each lead booked or not in the Google app. Dispute any lead that isn't a real job, and you get that money back.</span><span lang="es">Conteste las llamadas de 7 AM a 9 PM, porque Google lo baja si no contesta. Marque cada cliente como agendado o no en la app de Google. Dispute cualquier cliente que no sea un trabajo real y le devuelven ese dinero.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow"><span lang="en">Where the ads show up</span><span lang="es">Dónde aparecen los anuncios</span></div>
+      <h2><span lang="en">Two spots at the top of Google, both pointing to you</span><span lang="es">Dos lugares arriba en Google, los dos llevan a usted</span></h2>
+      <p><span lang="en">Local Services Ads sit first. The new search ad sits right under them, with your phone number, your reviews and links to the exact service.</span><span lang="es">Los Local Services Ads aparecen primero. El nuevo anuncio de búsqueda aparece justo debajo, con su teléfono, sus reseñas y enlaces al servicio exacto. Los anuncios se muestran en inglés.</span></p>
+    </div>
+    <div class="mock-wrap">
+      <div>
+        <div class="phone g-font" aria-label="Example of the ads on a phone">
+          <div class="mock-search"><div class="mock-bar">roof repair near me</div></div>
+          <div class="mock-block" style="border-bottom:8px solid var(--surface-subtle)">
+            <div class="spons">Sponsored · Roofers near Woodbridge</div>
+            <div class="lsa-card">
+              <div class="name">RC All Exteriors</div>
+              <div class="meta">5.0 <span class="stars">★★★★★</span> (49) · Roofer</div>
+              <div class="meta">Serves Woodbridge · Open 7 AM to 9 PM</div>
+              <div class="btns"><span class="btn-solid">Call</span><span class="btn-line">Message</span></div>
+            </div>
+            <div class="other">Other roofers</div>
+          </div>
+          <div class="mock-block ad hl">
+            <div class="spons">Sponsored</div>
+            <div class="adv"><div class="fav">RC</div><div><span class="n">RC All Exteriors</span><span class="u">rcallexteriors.com/roof-repair</span></div></div>
+            <div class="ad-h">Roof Repair in Woodbridge | Roof Leak? Call Us Today</div>
+            <div class="ad-d">Leaking roof? We find the source and fix it right. Book a free roof inspection today.</div>
+            <div class="ad-d" style="font-size:13px">Class A Licensed · BBB Accredited · 10-Year Warranty</div>
+            <div class="chips"><span>Free Roof Inspection</span><span>Financing</span><span>Reviews</span></div>
+            <div class="callbtn">Call RC All Exteriors</div>
+          </div>
+        </div>
+        <p class="caption"><span lang="en">On a phone, where most roofing searches happen</span><span lang="es">En el celular, donde pasan la mayoría de las búsquedas</span></p>
+      </div>
+      <div>
+        <div class="browser g-font" aria-label="Example of the search ad on a computer">
+          <div class="bar"><i></i><i></i><i></i></div>
+          <div class="body">
+            <div class="mock-bar" style="max-width:480px">roof replacement woodbridge va</div>
+            <div class="spons" style="margin-top:6px">Sponsored</div>
+            <div class="adv"><div class="fav">RC</div><div><span class="n">RC All Exteriors</span><span class="u">https://rcallexteriors.com/roof-replacement</span></div></div>
+            <div class="ad-h">Roof Replacement Woodbridge | New Roof, Fair Price | Roof Financing Available</div>
+            <div class="ad-d">New roof with financing through Enhancify. Free inspection and a written estimate. Class A licensed, BBB accredited, 10-year workmanship warranty.</div>
+            <div class="sitelinks">
+              <div><b>Free Roof Inspection</b><span>Know what your roof needs</span></div>
+              <div><b>Financing</b><span>Monthly payments available</span></div>
+              <div><b>49 Five-Star Reviews</b><span>See what neighbors say</span></div>
+              <div><b>10-Year Warranty</b><span>On every roof we install</span></div>
+            </div>
+            <div class="ad-d">(703) 677-1976 · Woodbridge, VA</div>
+          </div>
+        </div>
+        <p class="caption"><span lang="en">On a computer, with links straight to the service, financing and reviews</span><span lang="es">En la computadora, con enlaces directos al servicio, financiamiento y reseñas</span></p>
+        <div class="grid g3" style="margin-top:24px">
+          <div class="card"><h3 style="font-size:18px;margin-bottom:8px">Local Services Ads</h3><p class="small"><span lang="en">Top spot. You pay per lead, not per click.</span><span lang="es">El primer lugar. Paga por cliente, no por clic.</span></p></div>
+          <div class="card"><h3 style="font-size:18px;margin-bottom:8px"><span lang="en">Search ads</span><span lang="es">Anuncios de búsqueda</span></h3><p class="small"><span lang="en">Right under LSA. You pay per click, only on searches we picked.</span><span lang="es">Justo debajo de LSA. Paga por clic, solo en búsquedas que elegimos.</span></p></div>
+          <div class="card"><h3 style="font-size:18px;margin-bottom:8px"><span lang="en">Call button</span><span lang="es">Botón de llamada</span></h3><p class="small"><span lang="en">Calls ring your phone and get counted, so we know which ads pay off.</span><span lang="es">Las llamadas suenan en su teléfono y se cuentan, así sabemos qué anuncios funcionan.</span></p></div>
+        </div>
+      </div>
+    </div>
+    <p class="note"><span lang="en">Examples use the ads we wrote for you. Google sets the final layout.</span><span lang="es">Los ejemplos usan los anuncios que escribimos para usted. Google decide el diseño final.</span></p>
+  </div>
+</section>
+
+<section class="muted-bg">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow"><span lang="en">How the campaign is built</span><span lang="es">Cómo se arma la campaña</span></div>
+      <h2><span lang="en">Five groups of searches, each with its own ad and page</span><span lang="es">Cinco grupos de búsquedas, cada uno con su anuncio y su página</span></h2>
+      <p><span lang="en">Most of the $70 goes to repairs and people looking for a roofer, the searches closest to a call. Exterior repairs keep the phone ringing through the slow months.</span><span lang="es">La mayor parte de los $70 va a reparaciones y a gente buscando un techador, las búsquedas más cerca de una llamada. Las reparaciones exteriores mantienen el teléfono sonando en los meses lentos.</span></p>
+    </div>
+    <div class="budget-chip"><span lang="en">Daily budget</span><span lang="es">Presupuesto diario</span><div class="h"><span lang="en">$70 a day</span><span lang="es">$70 al día</span></div><span lang="en">About $2,100 a month</span><span lang="es">Unos $2,100 al mes</span></div>
+    <div class="groups">
+      <div class="group"><div class="top"><h3><span lang="en">Roof repair and leaks</span><span lang="es">Reparación de techos y goteras</span></h3><div class="amt">$21<small>30%</small></div></div><div class="kw"><span>roof repair</span><span>roof repair near me</span><span>roof leak repair</span><span>roof leaking</span><span>emergency roof repair</span><span>storm damage roof repair</span><span>flat roof repair</span></div><div class="dest"><b><span lang="en">Roof repair page</span><span lang="es">Página de reparación</span></b></div></div>
+      <div class="group"><div class="top"><h3><span lang="en">Roofing contractor</span><span lang="es">Contratista de techos</span></h3><div class="amt">$21<small>30%</small></div></div><div class="kw"><span>roofer near me</span><span>roofing contractor</span><span>roofing company</span><span>local roofer</span><span>roofing woodbridge va</span></div><div class="dest"><b><span lang="en">Woodbridge roofer page</span><span lang="es">Página de techador en Woodbridge</span></b></div></div>
+      <div class="group"><div class="top"><h3><span lang="en">Roof replacement</span><span lang="es">Reemplazo de techo</span></h3><div class="amt">$10.50<small>15%</small></div></div><div class="kw"><span>roof replacement</span><span>new roof</span><span>replace roof</span><span>roof replacement cost</span><span>roof financing</span></div><div class="dest"><b><span lang="en">Roof replacement page</span><span lang="es">Página de reemplazo</span></b></div></div>
+      <div class="group"><div class="top"><h3><span lang="en">Roof inspection</span><span lang="es">Inspección de techo</span></h3><div class="amt">$7<small>10%</small></div></div><div class="kw"><span>roof inspection</span><span>free roof inspection</span><span>roof inspection near me</span><span>roof inspector</span></div><div class="dest"><b><span lang="en">Woodbridge roofer page, free inspection up top</span><span lang="es">Página de Woodbridge, con la inspección gratis arriba</span></b></div></div>
+      <div class="group"><div class="top"><h3><span lang="en">Exterior repairs</span><span lang="es">Reparaciones exteriores</span></h3><div class="amt">$10.50<small>15%</small></div></div><div class="kw"><span>siding repair</span><span>gutter repair</span><span>gutter installation</span><span>skylight repair</span><span>window repair</span><span>door repair</span></div><div class="dest"><b><span lang="en">Your siding, gutters, skylights and windows pages</span><span lang="es">Sus páginas de siding, canaletas, tragaluces y ventanas</span></b></div></div>
+    </div>
+    <div class="grid g3" style="margin-top:24px">
+      <div class="panel" style="background:#fff;border:1px solid var(--border)"><h3><span lang="en">Searches we block</span><span lang="es">Búsquedas que bloqueamos</span></h3><p><span lang="en">Job seekers, DIY and how-to, materials for sale, Home Depot and Lowe's, car and RV roofs, sheds, renters, and anyone outside Virginia. You don't pay for those clicks.</span><span lang="es">Gente buscando trabajo, "hágalo usted mismo", materiales en venta, Home Depot y Lowe's, techos de carros y RV, cobertizos, inquilinos y cualquiera fuera de Virginia. No paga por esos clics.</span></p></div>
+      <div class="panel" style="background:#fff;border:1px solid var(--border)"><h3><span lang="en">Where and when</span><span lang="es">Dónde y cuándo</span></h3><p><span lang="en">Woodbridge, Lake Ridge, Dale City, Manassas, Lorton, Fairfax, Springfield, Alexandria, Arlington, McLean and nearby. Every day, 6 AM to 10 PM. Search results only, no banner ads.</span><span lang="es">Woodbridge, Lake Ridge, Dale City, Manassas, Lorton, Fairfax, Springfield, Alexandria, Arlington, McLean y alrededores. Todos los días, 6 AM a 10 PM. Solo resultados de búsqueda, sin anuncios gráficos.</span></p></div>
+      <div class="panel" style="background:#fff;border:1px solid var(--border)"><h3><span lang="en">What the ads say</span><span lang="es">Qué dicen los anuncios</span></h3><p><span lang="en">Free roof inspection, 10-year workmanship warranty, 49 five-star Google reviews, Class A licensed, BBB accredited, and financing through Enhancify.</span><span lang="es">Inspección de techo gratis, garantía de mano de obra de 10 años, 49 reseñas de cinco estrellas en Google, licencia Clase A, acreditación BBB y financiamiento con Enhancify.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow"><span lang="en">Tracking and rollout</span><span lang="es">Seguimiento y lanzamiento</span></div>
+      <h2><span lang="en">Every call and form gets counted, so money moves to what works</span><span lang="es">Cada llamada y formulario se cuenta, así el dinero va a lo que funciona</span></h2>
+    </div>
+    <div class="flow">
+      <div class="step"><h3><span lang="en">1. Someone searches</span><span lang="es">1. Alguien busca</span></h3><p><span lang="en">"roof leak repair" in Lake Ridge and sees your ad.</span><span lang="es">"roof leak repair" en Lake Ridge y ve su anuncio.</span></p></div>
+      <div class="step"><h3><span lang="en">2. Lands on the page</span><span lang="es">2. Llega a la página</span></h3><p><span lang="en">A roof repair page with your reviews, warranty, photos and one big call button.</span><span lang="es">Una página de reparación con sus reseñas, garantía, fotos y un botón grande para llamar.</span></p></div>
+      <div class="step"><h3><span lang="en">3. Calls or fills the form</span><span lang="es">3. Llama o llena el formulario</span></h3><p><span lang="en">The call rings your phone on a tracked line. The form comes straight to you.</span><span lang="es">La llamada suena en su teléfono por una línea rastreada. El formulario le llega directo.</span></p></div>
+      <div class="step dark"><h3>4. Command Center</h3><p><span lang="en">Every lead, from LSA and search, in one place with where it came from and what it cost.</span><span lang="es">Cada cliente, de LSA y búsqueda, en un solo lugar con de dónde vino y cuánto costó.</span></p></div>
+      <div class="step ring"><h3><span lang="en">5. Google learns</span><span lang="es">5. Google aprende</span></h3><p><span lang="en">Booked jobs go back to Google, so it finds more people like them.</span><span lang="es">Los trabajos agendados regresan a Google, así encuentra más gente parecida.</span></p></div>
+    </div>
+    <div class="two">
+      <div class="card" style="padding:28px">
+        <h3 style="font-size:22px;margin-bottom:20px"><span lang="en">Rollout</span><span lang="es">Calendario</span></h3>
+        <ul class="tl">
+          <li><span class="when"><span lang="en">Done</span><span lang="es">Hecho</span></span><span><span lang="en">Advertiser verification. LSA open 7 AM to 9 PM every day, with siding, windows, doors, gutters and skylights added.</span><span lang="es">Verificación del anunciante. LSA abierto de 7 AM a 9 PM todos los días, con siding, ventanas, puertas, canaletas y tragaluces.</span></span></li>
+          <li><span class="when">Dec 1-5</span><span><span lang="en">Call and form tracking set up. Tracked phone line added.</span><span lang="es">Seguimiento de llamadas y formularios. Se agrega una línea rastreada.</span></span></li>
+          <li><span class="when">Dec 7-11</span><span><span lang="en">Three ad pages built and tested: Woodbridge roofer, roof repair, roof replacement.</span><span lang="es">Tres páginas para anuncios hechas y probadas: techador en Woodbridge, reparación y reemplazo.</span></span></li>
+          <li><span class="when">Dec 14</span><span><span lang="en">Search campaign goes live at $70 a day. Two weeks of learning, then we tune it.</span><span lang="es">La campaña de búsqueda sale a $70 al día. Dos semanas de aprendizaje y luego la ajustamos.</span></span></li>
+          <li><span class="when"><span lang="en">Weekly</span><span lang="es">Semanal</span></span><span><span lang="en">A short update from us: leads, cost per lead, and what we changed.</span><span lang="es">Un resumen corto de nuestra parte: clientes, costo por cliente y qué cambiamos.</span></span></li>
+          <li><span class="when"><span lang="en">Mid Jan</span><span lang="es">Mitad ene</span></span><span><span lang="en">Review together. Move to $100 a day only if leads come in under $200 each.</span><span lang="es">Revisamos juntos. Subimos a $100 al día solo si cada cliente cuesta menos de $200.</span></span></li>
+        </ul>
+      </div>
+      <div class="need">
+        <h3><span lang="en">What we need from you</span><span lang="es">Lo que necesitamos de usted</span></h3>
+        <ul>
+          <li><span><span lang="en">OK the $70 a day budget, about $2,100 a month, billed by Google to your card</span><span lang="es">Aprobar el presupuesto de $70 al día, unos $2,100 al mes, cobrados por Google a su tarjeta</span></span></li>
+          <li><span><span lang="en">Answer calls 7 AM to 9 PM, or tell us who will</span><span lang="es">Contestar llamadas de 7 AM a 9 PM, o decirnos quién lo hará</span></span></li>
+          <li><span><span lang="en">Mark each LSA lead booked or not in the Google app, so Google sends better ones</span><span lang="es">Marcar cada cliente de LSA como agendado o no en la app de Google, para que mande mejores</span></span></li>
+          <li><span><span lang="en">A few new job photos when you can, for the ad pages</span><span lang="es">Algunas fotos nuevas de trabajos cuando pueda, para las páginas</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="h"><span lang="en">Questions? Call or text Sam.</span><span lang="es">¿Preguntas? Llame o escriba a Sam.</span></div>
+    <div class="contact">
+      <a href="tel:+12406980033">240-698-0033</a>
+      <a href="mailto:sam@thesurgeagency.com">sam@thesurgeagency.com</a>
+    </div>
+    <p>The Surge Agency · thesurgeagency.com</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btns = document.querySelectorAll('.lang button');
+    function set(l) {
+      root.setAttribute('data-lang', l);
+      root.setAttribute('lang', l);
+      btns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-set') === l ? 'true' : 'false'); });
+      try { localStorage.setItem('rc-lang', l); } catch (e) {}
+    }
+    btns.forEach(function (b) { b.addEventListener('click', function () { set(b.getAttribute('data-set')); }); });
+    var saved = null;
+    try { saved = localStorage.getItem('rc-lang'); } catch (e) {}
+    var q = new URLSearchParams(location.search).get('lang');
+    set(q === 'es' || q === 'en' ? q : (saved || 'en'));
+  })();
+</script>
+</body>
+</html>
