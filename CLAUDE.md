@@ -41,6 +41,14 @@ older sections below disagree, this section wins.
   `window.surgeDealSigned(e.target)` before it opens Stripe.
 - One Stripe Payment Link per priced option, in `STRIPE_LINKS` at the top of the script. Each carries the client slug.
 - Each proposal also gets a few details that are specific to that client. Sam supplies those.
+- Every proposal gets its own share card (the picture that shows when the link is pasted in Slack, a text or an email).
+  Recipe, set by Sam on Dec 3, 2026: light card, Surge wordmark, client name, document type and month in the dark top bar,
+  the page's own headline with the last lines in lime, three short tags, the dot grid. No price, no phone number, no findings.
+  Build it from `templates/og-card.html` (the address to use is in the comment at the top of that file), screenshot it at
+  1200 x 630, save it as `clients/[name]/og-v1.png`, and point `og:image` and `twitter:image` at the full address
+  `https://proposals.thesurgeagency.com/clients/[name]/og-v1.png`. Copy the block of share tags from the Bath Fitter page.
+  When a card changes, save it under a new number (og-v2.png), because apps keep the old picture for a link they have seen.
+  `brand/SurgeProposalOG.png` is the old generic card. Do not use it on new proposals.
 - `templates/creative-agency.html` is the old dark layout. Keep it for the deal sheet block reference only.
 
 ## Proposal structure (creative agency)
