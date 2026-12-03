@@ -543,6 +543,8 @@
     .pay-done { display: none; text-align: center; padding: 1.5rem 0 0.5rem; }
     .pay-done .ck { width: 56px; height: 56px; border-radius: 50%; background: var(--lime); display: grid; place-items: center; font-size: 1.5rem; font-weight: 700; margin: 0 auto 1rem; box-shadow: 0 0 0 8px rgba(222,229,53,0.25); }
     .pay-done p { color: var(--muted); }
+    .cost-src { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.04em; color: var(--label); margin-top: 0.875rem; }
+    .cost-src a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--lime); text-decoration-thickness: 2px; text-underline-offset: 3px; }
     .draftnote { display: none; margin-top: 0.875rem; padding: 0.75rem 0.875rem; border-radius: 10px; background: #fef3c7; color: #78350f; font-size: 0.875rem; }
   </style>
 </head>
@@ -568,7 +570,7 @@
           <g transform="translate(2213, 517)"><path d="M0,0L380,0 L358,103 L152,103 L145,139 L350,139 L328,240 L123,240 L116,277 L321,277 L317.7,297.3 L300,378 L-76,378 L0,0Z"/></g>
         </svg>
         <span class="sep"></span>
-        <div class="who"><b>Bath Fitter San Diego</b><span>Local search proposal &middot; Draft</span></div>
+        <div class="who"><b>Bath Fitter San Diego</b><span>Local search proposal</span></div>
       </div>
       <div class="top-actions">
         <a class="phone" href="tel:+16192576251" aria-label="Call Surge at 619-257-6251">
@@ -824,6 +826,7 @@
     <div class="eyebrow rv">What waiting costs<span class="est">Estimate until we have your numbers</span></div>
     <div class="cost-big rv s1"><span class="hl">$8,700 to $13,400</span></div>
     <p class="cost-say rv s2">is what one Bath Fitter shower job is worth. Every search you are missing from, that job goes to whoever shows up first.</p>
+    <p class="cost-src rv s2">Source: <a href="https://bathfitterfam.com/bath-fitter-cost-2026/" target="_blank" rel="noopener">2026 pricing published by a Bath Fitter franchise, across 2,310 shower installs</a></p>
 
     <div class="stakes">
       <div class="stake rv s1">
@@ -842,7 +845,7 @@
         <p>is what it costs, website included. Less than one sold job a month.</p>
       </div>
     </div>
-    <p class="note rv">Job value comes from published Bath Fitter franchise pricing: most 2026 shower installations ran $8,723 to $13,445 across 2,310 installs (<a href="https://bathfitterfam.com/bath-fitter-cost-2026/">Bath Fitter Fam, pricing verified November 17, 2026</a>). For comparison, a January 2026 survey of 1,000 homeowners put most tub to shower conversions of any kind at $5,000 to $10,000 (<a href="https://www.thisoldhouse.com/bathrooms/tub-to-shower-conversion-cost">This Old House</a>). We replace this range with your San Diego average once you send it. Year one is $6,500 a month plus the $12,000 website.</p>
+    <p class="note rv">Job value comes from pricing published by another Bath Fitter franchise, not from your books: most of its 2026 shower installations ran $8,723 to $13,445 across 2,310 installs (<a href="https://bathfitterfam.com/bath-fitter-cost-2026/" target="_blank" rel="noopener">Bath Fitter Fam, pricing verified November 17, 2026</a>). For comparison, a January 2026 survey of 1,000 homeowners put most tub to shower conversions of any kind at $5,000 to $10,000 (<a href="https://www.thisoldhouse.com/bathrooms/tub-to-shower-conversion-cost" target="_blank" rel="noopener">This Old House</a>). We replace this range with your San Diego average once you send it. Year one is $6,500 a month plus the $12,000 website.</p>
   </div>
 </section>
 
@@ -1032,7 +1035,7 @@
       <div class="line"><span>Website</span><b data-out="site">$1,000/mo x 12</b></div>
       <div class="due"><span>Due today</span><b data-out="due">$7,500</b></div>
       <button class="btn ink" type="submit" id="pay-go">Pay and start</button>
-      <div class="draftnote" id="draftnote">Draft: the Stripe payment link for this option is not connected yet.</div>
+      <div class="draftnote" id="draftnote">The payment link for this option is not connected yet. Call 619-257-6251.</div>
       <small>Your name approves the scope and price on this page: $6,500 a month, month to month, plus the website option you picked. Secure payment through Stripe. Questions? 619-257-6251</small>
     </form>
     <div class="pay-done" id="pay-done">
