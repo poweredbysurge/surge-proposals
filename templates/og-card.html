@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Surge proposal share card</title>
+<!--
+  SHARE CARD (Open Graph image) for a proposal. 1200 x 630.
+  Open this file in a browser with the proposal's details in the address, then screenshot it at 1200 x 630
+  and save it as clients/[name]/og-v1.png. Bump the number when the card changes, because Slack and iMessage
+  keep the old picture for a link they have already seen.
+
+  templates/og-card.html?client=Bath+Fitter+San+Diego&label=Local+search+proposal&a=The+bath+remodeler&b=San+Diego|finds+first.&foot=On+Google|On+the+map|In+AI+answers&date=December+2026&theme=light
+
+  a = plain headline lines, b = highlighted headline lines. Split lines with |. theme = light or dark.
+-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/archivo@5/900.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/700.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5/500.css" />
+<style>
+  :root { --ink: #09090b; --paper: #f4f4f2; --lime: #dee535; --muted: #52525b; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { font-family: Manrope, sans-serif; color: var(--ink); background: radial-gradient(760px 460px at 92% 34%, rgba(222,229,53,0.42), transparent 62%), var(--paper); position: relative; }
+  .bar { height: 104px; background: var(--ink); display: flex; align-items: center; gap: 28px; padding: 0 64px; }
+  .bar svg { height: 34px; width: auto; flex: none; }
+  .bar .rule { width: 1px; height: 40px; background: rgba(255,255,255,0.18); }
+  .bar .who { color: #fff; font-weight: 700; font-size: 26px; letter-spacing: -0.01em; line-height: 1.15; }
+  .mono { font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: 15px; letter-spacing: 0.16em; text-transform: uppercase; }
+  .bar .mono { color: #a1a1aa; display: block; margin-top: 4px; }
+  .bar .date { margin-left: auto; color: #a1a1aa; }
+  h1 { font-family: Archivo, sans-serif; font-weight: 900; text-transform: uppercase; font-size: 104px; line-height: 0.98; letter-spacing: -0.03em; padding: 58px 64px 0; }
+  h1 span { display: block; width: max-content; }
+  h1 .hl { background: var(--lime); padding: 0 0.1em; margin-left: -0.1em; }
+  h1 .hl + .hl { margin-top: 6px; }
+  .foot { position: absolute; left: 64px; bottom: 50px; display: flex; gap: 12px; }
+  .foot span { border: 1.5px solid rgba(9,9,11,0.22); border-radius: 999px; padding: 9px 18px; background: rgba(255,255,255,0.7); color: var(--ink); font-size: 14px; }
+  .dots { position: absolute; right: 64px; bottom: 50px; display: grid; grid-template-columns: repeat(9, 14px); gap: 12px; }
+  .dots i { width: 14px; height: 14px; border-radius: 50%; background: rgba(9,9,11,0.14); }
+  .dots i.on { background: var(--ink); }
+  body.dark { color: #fff; background: radial-gradient(760px 460px at 92% 30%, rgba(222,229,53,0.22), transparent 62%), var(--ink); }
+  body.dark .bar { background: transparent; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  body.dark h1 .hl { background: none; color: var(--lime); padding: 0; margin-left: 0; }
+  body.dark .foot span { border-color: rgba(255,255,255,0.22); background: rgba(255,255,255,0.05); color: #e4e4e7; }
+  body.dark .dots i { background: rgba(255,255,255,0.14); } body.dark .dots i.on { background: var(--lime); box-shadow: 0 0 10px rgba(222,229,53,0.7); }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <svg viewBox="24 493 2593 426" aria-label="Surge" fill="#dee535" fill-rule="evenodd">
+          <g transform="translate(545.8, 516.9)"><path d="M0,0L341.2,0.1 L319.2,103.1 L86.2,104.1 L78.2,139.1 L271.9,138.8 L281.5,140.1 L288.7,142.7 L295.5,147.3 L299.8,152.2 L304.8,164.8 L304.9,181.2 L274.1,334.9 L266.8,356.2 L260.8,365 L253.3,371.4 L243.9,376.4 L236.5,378.2 L-272.8,378.1 L-228.8,313.1 L-378.8,316.1 L-373.8,308.9 L-327.8,262.1 L-497.8,262.1 L-411.7,230.7 L-168.8,151.1 L-172.9,168.3 L-193.8,236.1 L-92.8,229.1 L-115.8,264.1 L121.2,265.1 L125.2,242.1 L-40.6,242 L-49.8,240.2 L-58.3,236.1 L-64.3,230.2 L-68.4,223.2 L-71.8,209.1 L-70.3,196.7 L-35.7,29 L-30.7,17.8 L-22.3,8.6 L-11.9,2.3 L0,0Z"/></g>
+          <g transform="translate(905, 517)"><path d="M0,0L172,0 L115,278 L137.3,278 L164,278 L177.2,205.9 L219,0 L392,0 L325,347.6 L319.9,361.2 L311.9,370.7 L301.6,376.2 L287.4,378.4 L-38.9,378.6 L-52.5,376.5 L-62.6,369.4 L-67.3,362.4 L-69.7,354.4 L-68.2,336.2 L0,0Z"/></g>
+          <g transform="translate(1315, 517)"><path d="M0,0L391.4,-0.4 L406.8,2.5 L418.8,10.5 L423.5,17.4 L425.8,24.6 L425.4,43 L393.1,207.3 L388.3,222.5 L384.4,229.3 L379,235 L365.5,241 L314,243 L386,378 L209,378 L138,243 L135,243 L108,378 L-73,378 L0,0ZM161,103L151,154 L219,154 L228,103 L161,103Z"/></g>
+          <g transform="translate(1808.6, 516.9)"><path d="M0,0L382.4,0.1 L362.4,103.1 L111.4,103.1 L77.4,277.1 L149.4,276.1 L158.4,232.1 L113.4,232.1 L115.6,215.7 L131.4,139.1 L355.4,139.1 L308.4,378.1 L-70.3,378.6 L-80.2,377.3 L-87.3,374.7 L-94,370.4 L-100.3,364.1 L-104.5,357.3 L-107.2,348.2 L-106.8,327.5 L-49.8,40.2 L-44.4,27.5 L-29.6,10.9 L-15.4,3 L0,0Z"/></g>
+          <g transform="translate(2213, 517)"><path d="M0,0L380,0 L358,103 L152,103 L145,139 L350,139 L328,240 L123,240 L116,277 L321,277 L317.7,297.3 L300,378 L-76,378 L0,0Z"/></g>
+        </svg>
+    <div class="rule"></div>
+    <div><div class="who" id="client"></div><span class="mono" id="label"></span></div>
+    <div class="mono date" id="date"></div>
+  </div>
+  <h1 id="h"></h1>
+  <div class="foot" id="foot"></div>
+  <div class="dots" id="dots"></div>
+<script>
+  const q = new URLSearchParams(location.search), get = (k, d) => q.get(k) || d;
+  const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  document.body.className = get('theme', 'light');
+  document.getElementById('client').textContent = get('client', 'Client name');
+  document.getElementById('label').textContent = get('label', 'Proposal');
+  document.getElementById('date').textContent = get('date', '');
+  const a = get('a', 'The headline').split('|'), b = get('b', 'goes here.').split('|');
+  document.getElementById('h').innerHTML = a.map(t => `<span>${esc(t)}</span>`).join('') + b.map(t => `<span class="hl">${esc(t)}</span>`).join('');
+  // shrink the headline until its longest line fits the card
+  const h1 = document.getElementById('h'); let fs = 104;
+  const fit = () => { while (fs > 56 && Math.max(...[...h1.children].map(s => s.getBoundingClientRect().width)) > 1072) { fs -= 2; h1.style.fontSize = fs + 'px'; } };
+  fit(); if (document.fonts) document.fonts.ready.then(fit);
+  document.getElementById('foot').innerHTML = get('foot', '').split('|').filter(Boolean).map(t => `<span class="mono">${esc(t)}</span>`).join('');
+  // the map motif from the proposal: a 9 x 5 field of dots, lit toward the right
+  const lit = new Set([6,7,8,15,16,17,24,25,26,33,34,35,42,43,44,14,23,32,5,41]);
+  document.getElementById('dots').innerHTML = Array.from({ length: 45 }, (_, i) => `<i class="${lit.has(i) ? 'on' : ''}"></i>`).join('');
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Bath Fitter San Diego - proposal notes
 
-Status: v7 in `index.html` (2026-12-02), Stripe links connected. Not committed, not routed, not sent.
+Status: LIVE FOR REVIEW at proposals.thesurgeagency.com/bath-fitter-san-diego since 2026-12-03 (v9, header still says Draft). Stripe links connected. Not sent to the client yet.
 
 - Contact: Melissa Ouellette (mouellette@bathfitter.com). Owner and decision maker: Justin.
 - Discovery call: 2026-12-02. Meeting with Melissa planned for Fri 2026-12-04.
@@ -71,3 +71,9 @@ Still open before it goes out:
 - Map dot grids are still illustrations (Mario's Local Falcon scans replace them). The phone walkthrough is still drawn, not captured.
 - Melissa's average job value replaces the placeholder range.
 - Remove "Draft" from the header, add routes to build.sh and vercel.json, commit and push.
+
+## Published for review, and the share card (2026-12-03)
+
+- Published 2026-12-03 through PR #5. Mario has the link in #leads for review.
+- Pay and start is live on the published page. Do not submit the sheet while reviewing.
+- Share card: `og-v1.png`, light, built from `templates/og-card.html`. Recipe for all new proposals is in CLAUDE.md under "Working template".
