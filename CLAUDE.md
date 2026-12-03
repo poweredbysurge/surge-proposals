@@ -49,6 +49,7 @@ older sections below disagree, this section wins.
   `https://proposals.thesurgeagency.com/clients/[name]/og-v1.png`. Copy the block of share tags from the Bath Fitter page.
   When a card changes, save it under a new number (og-v2.png), because apps keep the old picture for a link they have seen.
   `brand/SurgeProposalOG.png` is the old generic card. Do not use it on new proposals.
+- Favicon: the green Surge bolt on black, `/brand/favicon.png` (the same file as the website's). Link it from this site, not from thesurgeagency.com. The old `https://thesurgeagency.com/favicon.ico` link on earlier proposals no longer exists.
 - `templates/creative-agency.html` is the old dark layout. Keep it for the deal sheet block reference only.
 
 ## Proposal structure (creative agency)
