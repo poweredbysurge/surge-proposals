@@ -71,6 +71,7 @@ It holds the key facts Surge HQ needs to set the client up the moment they pay: 
 - The page loads `/brand/deal-sign.js`, and the signature handler calls `if (window.surgeDealSigned) window.surgeDealSigned(e.target);`. The signature form's fields are named `signer_name`, `signer_title` and `date`. That is what tells Surge HQ the deal was signed.
 - Run `node scripts/check-deal-sheets.mjs [name]` before pushing. `build.sh` runs it, and the deploy stops if a sheet is missing or incomplete.
 - If the price or scope on the page changes, change the deal sheet in the same edit.
+- If the client picks something at signing that changes what they pay (website monthly or in full, for example), mark that option `"priced": true`, put only the part that is the same for every choice in `price`, and leave `first_payment` out. See `adr/ADR-004-priced-options-carry-the-first-payment.md`.
 - Never add a new proposal to `scripts/deal-sheet-legacy.json`. That list is only for proposals sent before Nov 23, 2026.
 - Why and how: `adr/ADR-002-deal-sheet-on-every-proposal.md`.
 

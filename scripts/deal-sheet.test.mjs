@@ -57,6 +57,24 @@ test('a missing phone is a note, not a blocker; a slug that differs from the fol
   assert.equal(r.warnings.length, 2);
 });
 
+test('a priced option lets the sheet leave the first payment out', () => {
+  const withOption = (priced) => { const s = good(); s.options = [{ key: 'website_payment', label: 'Website payment', field: 'website_payment', ...(priced === undefined ? {} : { priced }) }]; delete s.first_payment; return s; };
+  assert.deepEqual(validateDealSheet(withOption(true)).errors, []);
+  assert.match(validateDealSheet(withOption(undefined)).errors.join(' | '), /first_payment\.amount/);
+  assert.match(validateDealSheet(withOption(false)).errors.join(' | '), /first_payment\.amount/);
+  const bad = withOption(true); bad.options[0].priced = 'yes';
+  assert.match(validateDealSheet(bad).errors.join(' | '), /"priced" is true/);
+  const both = withOption(true); both.first_payment = { amount: 0, due: 'at signing' };
+  assert.match(validateDealSheet(both).errors.join(' | '), /first_payment\.amount/);
+  const lines = summaryLines(withOption(true)).join('\n');
+  assert.match(lines, /First payment: depends on the website payment chosen at signing/);
+  assert.doesNotMatch(lines, /[\u2013\u2014]/);
+  const built = buildSignedDeal({ slug: 'acme-roofing', signed_by: 'Pat Lee', fields: { website_payment: '$9,600 paid in full' } }, page(withOption(true)), 'https://example.test/acme-roofing');
+  assert.equal(built.ok, true);
+  assert.equal(built.payload.sheet.first_payment, undefined);
+  assert.ok(built.lines.includes('Website payment: $9,600 paid in full'));
+});
+
 test('reading the sheet off a page', () => {
   assert.deepEqual(extractDealSheet(page(good())).sheet.client.slug, 'acme-roofing');
   assert.match(extractDealSheet('<html></html>').error, /no deal sheet/);

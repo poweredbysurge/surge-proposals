@@ -1152,8 +1152,9 @@
 <!--
   DEAL SHEET. Hidden from the client, read by Surge HQ. Must match the page above.
   Check: node scripts/check-deal-sheets.mjs bath-fitter-san-diego
-  DRAFT: price.monthly and first_payment assume the website on monthly payments ($6,500 + $1,000).
-  Confirm how the pay-in-full choice should be recorded before this goes out.
+  price.monthly is the two services only ($3,500 + $3,000). The website is a priced option the client picks in the
+  Pay and start sheet ($1,000 a month for 12 months, or $9,600 in full), so there is no first_payment line here.
+  See adr/ADR-004.
 -->
 <script src="/brand/deal-sign.js"></script>
 <script type="application/json" id="surge-deal">
@@ -1170,10 +1171,9 @@
   "brand": "the-surge-agency",
   "services": ["local-seo-aeo", "ai-authority", "custom-website"],
   "options": [
-    { "key": "website_payment", "label": "Website payment", "field": "website_payment" }
+    { "key": "website_payment", "label": "Website payment", "field": "website_payment", "priced": true }
   ],
-  "price": { "one_time": 0, "monthly": 7500, "monthly_starts": "at signing", "tier": null, "term_months": null },
-  "first_payment": { "amount": 7500, "due": "at signing" },
+  "price": { "one_time": 0, "monthly": 6500, "monthly_starts": "at signing", "tier": null, "term_months": null },
   "website_path": "rebuild",
   "trade": "bath and shower remodeling",
   "offerings": ["Tub to shower conversions", "Shower remodeling", "Bathtub remodeling"],
