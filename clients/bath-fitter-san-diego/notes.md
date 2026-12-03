@@ -1,6 +1,6 @@
 # Bath Fitter San Diego - proposal notes
 
-Status: LIVE FOR REVIEW at proposals.thesurgeagency.com/bath-fitter-san-diego since 2026-12-03 (v9, header still says Draft). Stripe links connected. Not sent to the client yet.
+Status: LIVE at proposals.thesurgeagency.com/bath-fitter-san-diego since 2026-12-03. "Draft" came off the header on Dec 3 (Sam). Stripe links connected. Not sent to the client yet.
 
 - Contact: Melissa Ouellette (mouellette@bathfitter.com). Owner and decision maker: Justin.
 - Discovery call: 2026-12-02. Meeting with Melissa planned for Fri 2026-12-04.
@@ -102,3 +102,8 @@ Waiting on:
 - Map: Sam felt the Local Falcon export did not show what area each scan really covers. The two exports were lined up by their coastlines (the Morena scan center sits 335 px west and 48 px south of the El Cajon one, at 25.05 px per mile) and redrawn as one map to scale: `img/scan-map-base.webp` is the land and water, the dots, outlines, showrooms, place names and 5 mile scale bar are drawn in the page. Ranks were read off the two exports and match Mario's shares (44 of 81 and 23 of 81 in the top three).
 - The raw exports are not in the repo. Reports: ce8b6f550f8bf91 (El Cajon) and 1a259647c6891ec (Morena Blvd) in Local Falcon.
 - Still open: ending the $1,000 website line after 12 payments (Stripe subscription schedule at signing).
+
+## Draft removed (2026-12-03)
+
+- Sam: remove Draft, keep the placeholder job value for now, make sure it is sourced. The cost block now shows its source right under the number and says the range is another Bath Fitter franchise's published pricing (Bath Fitter Fam, Mullikin Group), not San Diego's books. Rechecked the source page on Dec 3: $8,723 to $13,445 across 2,310 shower installs, pricing verified November 17, 2026.
+- Swap in Melissa's real average when it arrives and redo the three derived figures.
