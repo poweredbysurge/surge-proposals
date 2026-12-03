@@ -77,3 +77,21 @@ Still open before it goes out:
 - Published 2026-12-03 through PR #5. Mario has the link in #leads for review.
 - Pay and start is live on the published page. Do not submit the sheet while reviewing.
 - Share card: `og-v1.png`, light, built from `templates/og-card.html`. Recipe for all new proposals is in CLAUDE.md under "Working template".
+
+## Mario's review, folded in (2026-12-03)
+
+Source: Mario's reply in #leads, https://poweredbysurge.slack.com/archives/C0ARAC3LGTW/p1796287089432299
+
+Done on the page:
+- The two drawn map grids are now the real Local Falcon scans (tub to shower conversion, 9x9, 10 miles, Dec 2). El Cajon: report ce8b6f550f8bf91, Bath Fitter #1 with 54.3%. Morena Blvd: report 1a259647c6891ec, Bath Fitter #15 with 3.7%, Shugarman's #4 with 28.4%. The Morena image shows Shugarman's rank at each point, not Bath Fitter's, and the page says so.
+- "Shugarman's holds the top five on every search we ran" now reads "Around their showroom, Shugarman's holds the top five on every search." In the El Cajon grid they are #26 to #77.
+- Scoreboard: the AI row is now "Times AI answers link to your site", 19 vs 465 across all AI tools tracked (Copilot and Grok included). On ChatGPT, Google AI, Perplexity and Gemini it is 0 vs 183. Articles: 316 is now "300+" (their Learning Center count includes videos).
+- "Local press nobody sees" is now "Local sponsorships nobody sees". These are sponsor logos, not press. Links: CBS 8 Working Fur Kids Giveathon (live per Ahrefs Nov 28, could not be opened from here), City of Santee Holiday Lighting (live, logo links to bathfittersd.com), Summer Movies in the Park (live, logo links to the ad page micro.bathfittersd.com/bath-remodel with ppc tracking). ArtWalk is gone and was dropped.
+- Words that ran together when the page is read as text (headline, scoreboard labels) now have spaces.
+
+Not changed, needs a decision:
+- Deal sheet on pay in full. HQ reads the signed `website_payment` field, but the price lines come from the fixed sheet ($7,500/mo, first payment $7,500), so a pay in full signing would post those next to "Website payment: $9,600 paid in full". Stripe would charge $16,100, then $6,500/mo. Mario's fix is price.monthly 6500 with no first_payment. The check script requires first_payment, so that needs a change to `scripts/deal-sheet.mjs` and an ADR, or a first_payment of 6500 that means "services only".
+- Nothing ends the $1,000/mo website line. Mario's suggestion: right after a monthly checkout, put a Stripe subscription schedule on it (12 cycles with the website item, then without). At minimum an HQ card due at month 12.
+
+Waiting on:
+- Melissa: Mario has a Gmail draft ready (job value, who covers what, Friday time).
