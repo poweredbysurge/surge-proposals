@@ -25,6 +25,24 @@ don't edit.
 - Load from Google Fonts: Bebas Neue 400, Manrope 400/500/600
 - Border radius: 8px standard, 16px cards
 
+## Working template (since 2026-12-02)
+New proposals start from `clients/bath-fitter-san-diego/index.html`. Sam made this light design the working
+template for all new proposals on Dec 2, 2026 (see `adr/ADR-003-sign-inside-pay-and-start.md`). Copy that file,
+then replace the client facts, the findings, the plan, the prices and the deal sheet. Where this section and the
+older sections below disagree, this section wins.
+
+- Light page, lime (#dee535) as a highlight behind dark text. Dark is kept for the header and the Investment section.
+- Fonts: Archivo 900 (display), Manrope (body), IBM Plex Mono (labels). Same tokens as thesurgeagency.com.
+- Fixed header: Surge wordmark, client name, document type, phone (619-257-6251), Pay and start. Progress tracker under it.
+- Order: hero that leads with the outcome, how buyers search (pinned phone walkthrough), what we found, what waiting costs, the plan, first 90 days, investment, why Surge.
+- Search visuals look like a real results page. No search engine logo. Sources for any outside number are linked on the page.
+- No separate signature section. Signing happens inside the Pay and start sheet: options, name, title, one button.
+  The sheet's form has `signer_name`, `signer_title`, `date` and one field per option, and its submit handler calls
+  `window.surgeDealSigned(e.target)` before it opens Stripe.
+- One Stripe Payment Link per priced option, in `STRIPE_LINKS` at the top of the script. Each carries the client slug.
+- Each proposal also gets a few details that are specific to that client. Sam supplies those.
+- `templates/creative-agency.html` is the old dark layout. Keep it for the deal sheet block reference only.
+
 ## Proposal structure (creative agency)
 Every proposal HTML file must include these sections in order:
 1. Hero — client name, project title, prepared by Surge, date
@@ -95,7 +113,7 @@ RESEND_API_KEY must be set in Vercel environment variables or emails will silent
 1. Sam provides: client name, proposal type (creative/home services), any notes
 2. Read clients/[name]/notes.md if it exists
 3. Ask for any missing critical info: budget range, timeline, key pain points
-4. Generate proposal.html using the creative-agency template as base
+4. Copy the working template (`clients/bath-fitter-san-diego/index.html`) to `clients/[name]/index.html` and rewrite it for the client
 5. Confirm scope and pricing with Sam before finalizing
 6. Fill in the deal sheet at the bottom of the page and run `node scripts/check-deal-sheets.mjs [name]`
 7. Output the file path and remind Sam to add the Stripe payment link (with the client slug on it)

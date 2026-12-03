@@ -13,6 +13,7 @@
     { "src": "/rc-all-exteriors", "dest": "/clients/rc-all-exteriors/index.html" },
     { "src": "/rc-all-exteriors/ads-plan", "dest": "/clients/rc-all-exteriors/ads-plan.html" },
     { "src": "/nonitos-roofing", "dest": "/clients/nonitos-roofing/index.html" },
+    { "src": "/bath-fitter-san-diego", "dest": "/clients/bath-fitter-san-diego/index.html" },
     { "src": "/home-source/onboarding", "dest": "/clients/home-source/onboarding.html" },
     { "src": "/home-source/phase-2", "dest": "/clients/home-source/phase-2.html" },
     { "src": "/rush-delivery", "dest": "/clients/rush-delivery/index.html" },
