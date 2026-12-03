@@ -95,3 +95,10 @@ Not changed, needs a decision:
 
 Waiting on:
 - Melissa: Mario has a Gmail draft ready (job value, who covers what, Friday time).
+
+## Deal sheet fix and the redrawn map (2026-12-03, later)
+
+- Deal sheet: Sam chose to change the check. The website payment option is now marked `"priced": true`, `price.monthly` is 6500 (the two services) and there is no `first_payment` line. See `adr/ADR-004-priced-options-carry-the-first-payment.md`. HQ already skips the first payment line when it is missing (surge-hq `signed-deal.ts`).
+- Map: Sam felt the Local Falcon export did not show what area each scan really covers. The two exports were lined up by their coastlines (the Morena scan center sits 335 px west and 48 px south of the El Cajon one, at 25.05 px per mile) and redrawn as one map to scale: `img/scan-map-base.webp` is the land and water, the dots, outlines, showrooms, place names and 5 mile scale bar are drawn in the page. Ranks were read off the two exports and match Mario's shares (44 of 81 and 23 of 81 in the top three).
+- The raw exports are not in the repo. Reports: ce8b6f550f8bf91 (El Cajon) and 1a259647c6891ec (Morena Blvd) in Local Falcon.
+- Still open: ending the $1,000 website line after 12 payments (Stripe subscription schedule at signing).

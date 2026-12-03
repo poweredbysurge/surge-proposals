@@ -81,7 +81,10 @@ export function validateDealSheet(sheet, { folder } = {}) {
   need(Array.isArray(options), 'options: a list (empty if the client chooses nothing at signing)');
   for (const o of Array.isArray(options) ? options : []) {
     need(isStr(o?.key) && /^[a-z0-9_]{1,40}$/.test(o.key) && isStr(o?.label) && isStr(o?.field), 'options: each one needs key, label and field (the name of the form field the client fills in)');
+    need(o?.priced === undefined || typeof o.priced === 'boolean', 'options: "priced" is true when the choice changes what the client pays, otherwise leave it out');
   }
+  // A priced option is a choice at signing that changes what the client pays (adr/ADR-004).
+  const pricedOptions = (Array.isArray(options) ? options : []).filter((o) => o?.priced === true);
 
   const p = sheet.price || {};
   need(isMoney(p.one_time), 'price.one_time: the one-time fee in dollars (0 if none)');
@@ -91,9 +94,13 @@ export function validateDealSheet(sheet, { folder } = {}) {
   need(p.term_months === null || (Number.isInteger(p.term_months) && p.term_months > 0), 'price.term_months: the minimum term in months, or null for month to month');
   if (p.monthly > 0) need(p.monthly_starts === 'at signing' || isDate(p.monthly_starts) || isStr(p.monthly_starts), 'price.monthly_starts: "at signing", a date (YYYY-MM-DD), or a short phrase like "month 2"');
 
-  const f = sheet.first_payment || {};
-  need(isMoney(f.amount) && f.amount > 0, 'first_payment.amount: what they pay first, in dollars');
-  need(f.due === 'at signing' || isDate(f.due), 'first_payment.due: "at signing" or a date (YYYY-MM-DD)');
+  // With a priced option the first payment depends on what the client picks, so the sheet may leave it out.
+  // Then price states only what is the same for every choice, and the option carries the rest.
+  if (!(sheet.first_payment == null && pricedOptions.length)) {
+    const f = sheet.first_payment || {};
+    need(isMoney(f.amount) && f.amount > 0, 'first_payment.amount: what they pay first, in dollars (it can be left out only when an option is marked "priced": true)');
+    need(f.due === 'at signing' || isDate(f.due), 'first_payment.due: "at signing" or a date (YYYY-MM-DD)');
+  }
 
   need(WEBSITE_PATHS.includes(sheet.website_path), `website_path: one of ${WEBSITE_PATHS.join(', ')}`);
   if (sheet.website_path === 'rebuild' || sheet.website_path === 'keep') need(isStr(c.website), 'client.website is needed when the website path is rebuild or keep');
@@ -123,7 +130,9 @@ export function summaryLines(sheet) {
   return [
     `Services: ${sheet.services.map((s) => SERVICES[s]?.name || s).join(', ')}`,
     `Price: ${price}${p.tier ? ` (${p.tier} tier)` : ''}${p.term_months ? `, ${p.term_months} month minimum` : ', month to month'}`,
-    `First payment: ${money(sheet.first_payment.amount)}, due ${sheet.first_payment.due}`,
+    sheet.first_payment
+      ? `First payment: ${money(sheet.first_payment.amount)}, due ${sheet.first_payment.due}`
+      : `First payment: depends on the ${(sheet.options || []).filter((o) => o?.priced === true).map((o) => o.label.toLowerCase()).join(' and ')} chosen at signing. The price above is before that choice`,
     `Website: ${{ new: 'new build', rebuild: `rebuild of ${sheet.client.website}`, keep: `keep ${sheet.client.website}`, none: 'not part of this deal' }[sheet.website_path]}`,
     `They sell: ${sheet.offerings.join(', ')}`,
     `Where: ${sheet.service_areas.join(', ')}`,
