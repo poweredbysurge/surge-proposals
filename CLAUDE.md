@@ -119,9 +119,17 @@ Sent from: proposals@updates.thesurgeagency.com
 No email is sent to the client — they only interact via the proposal page.
 RESEND_API_KEY must be set in Vercel environment variables or emails will silently fail.
 
+## Where the numbers come from (since 2026-12-07)
+Every number on a proposal comes from Surge HQ's proposal data pull, never from Agency OS (retired, see
+`adr/ADR-005-proposal-data-from-surge-hq.md`). HQ pulls Ahrefs (market table, traffic history, top pages,
+funnel, demand), DataForSEO (live map pack and ranks in the prospect's city) and Local Falcon, and saves it
+to the workspace vault at `clients/[name]/proposal-pull.md`. To run it, send the HQ bot:
+`proposal pull [name] [domain] in [City, ST] services: [a, b]` (add `competitors: a.com, b.com`, `company: [name on Google]`, `scan`).
+Use the pull's numbers as they are, write n/a where it says n/a, and never quote the prospect before a discovery call.
+
 ## How to generate a new proposal
 1. Sam provides: client name, proposal type (creative/home services), any notes
-2. Read clients/[name]/notes.md if it exists
+2. Read clients/[name]/notes.md if it exists, and the HQ pull (above)
 3. Ask for any missing critical info: budget range, timeline, key pain points
 4. Copy the working template (`clients/bath-fitter-san-diego/index.html`) to `clients/[name]/index.html` and rewrite it for the client
 5. Confirm scope and pricing with Sam before finalizing

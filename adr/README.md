@@ -44,3 +44,4 @@ Decisions that belong elsewhere:
 | 002 | [Every proposal carries a deal sheet that Surge HQ reads](ADR-002-deal-sheet-on-every-proposal.md) | Accepted | In progress | 2026-11-23 |
 | 003 | [Signing lives inside the Pay and start sheet, on the light proposal design](ADR-003-sign-inside-pay-and-start.md) | Accepted | In progress | 2026-12-02 |
 | 004 | [A priced option can stand in for the first payment line](ADR-004-priced-options-carry-the-first-payment.md) | Accepted | Wired and live | 2026-12-03 |
+| 005 | [Proposal data comes from Surge HQ, not Agency OS](ADR-005-proposal-data-from-surge-hq.md) | Accepted | Wired (HQ proposal pull) | 2026-12-07 |
