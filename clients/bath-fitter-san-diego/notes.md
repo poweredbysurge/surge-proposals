@@ -107,3 +107,11 @@ Waiting on:
 
 - Sam: remove Draft, keep the placeholder job value for now, make sure it is sourced. The cost block now shows its source right under the number and says the range is another Bath Fitter franchise's published pricing (Bath Fitter Fam, Mullikin Group), not San Diego's books. Rechecked the source page on Dec 3: $8,723 to $13,445 across 2,310 shower installs, pricing verified November 17, 2026.
 - Swap in Melissa's real average when it arrives and redo the three derived figures.
+
+## Melissa's numbers on the page (2026-12-07)
+
+- Melissa replied on Dec 7 with the average job value, the close rate and the 2026 lead source report from Lead Perfection. Her answers and the report are kept out of this folder on purpose, because everything under `clients/` is published with the site. They are in the Claude project doc and in the workspace at `clients/bath-fitter-san-diego/`.
+- What waiting costs now uses her job value in place of the published range, and the three figures under it were redone. The "Estimate" tag and the outside source are gone.
+- New block at the end of What we found: "9,156 leads this year. 78 from Google." It charts her lead report by type of source (leads, and the share that became an appointment). Vendors are grouped and not named.
+- First 90 days: owner access to the Google profile, site and domain is the first step, and each of the four measures shows where it starts today.
+- Deal sheet unchanged. `node scripts/check-deal-sheets.mjs bath-fitter-san-diego` passes.
